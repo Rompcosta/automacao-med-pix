@@ -1,0 +1,34 @@
+# configuração e dados locais (nunca versionar)
+config.ini
+!modulos/kyb/config.ini
+clientes.csv
+grupos_whatsapp.csv
+licenca_maquina.dat
+assinatura_seguranca.json
+PARAR.txt
+
+# pastas geradas pela automação
+logs/
+estado/
+downloads/
+screenshots/
+auditoria/
+conferencia/
+verificacao/
+backups/
+scripts_gerados/
+saida/
+perfil_*/
+
+# Python / ambiente
+.venv/
+__pycache__/
+*.pyc
+
+# arquivos de trabalho
+*.part
+*.tmp
+*.xlsx
+*.csv
+*.pdf
+*.zip
